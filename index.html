@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikolai Ivanov — Aerial Photography</title>
+<meta name="description" content="Explore Nikolai Ivanov’s aerial photographs of sea, mountain and city landscapes in Greece and Bulgaria.">
+<link rel="stylesheet" href="style.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+</svg>
+<header>
+  <a class="brand" href="#home">
+    <svg viewBox="0 0 56 42" aria-hidden="true"><path d="M2 30 20 7l9 12L39 5l15 25M11 30 27 9l16 21M2 36q12-6 26-1t26-1"/></svg>
+    Nikolai Ivanov
+  </a>
+  <nav aria-label="Portfolio"><a href="#home">Home</a><a href="#sea">Sea</a><a href="#mountain">Mountain</a><a href="#city">City</a></nav>
+  <button class="about" onclick="document.querySelector('#bio').showModal()">About me <svg><use href="#arrow"/></svg></button>
+</header>
+<main>
+<section class="hero">
+  <img id="cover" src="photos/71.jpg" fetchpriority="high" alt="A boat beside the rocky coast of Halkidiki">
+  <div class="intro">
+    <div class="label">Drone photography</div>
+    <h1>Aerial<br><em>Perspectives</em></h1>
+    <a class="explore" href="#collections">Explore collections <svg><use href="#arrow"/></svg></a>
+  </div>
+  <div class="controls">
+    <button class="prev" aria-label="Previous featured photo"><svg><use href="#arrow"/></svg></button>
+    <button class="next" aria-label="Next featured photo"><svg><use href="#arrow"/></svg></button>
+    <span id="number">01</span><span class="track"></span>03
+    <span class="place"><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.7"/></svg><span aria-live="polite">Halkidiki, Greece</span></span>
+  </div>
+</section>
+<section id="collections">
+  <div class="heading"><h2>Collections</h2><span></span><small></small></div>
+  <div class="cards"></div>
+</section>
+<section id="gallery" hidden>
+  <a href="#collections">← &nbsp; All collections</a>
+  <div class="heading"><h1></h1><span></span><small></small></div>
+  <div class="grid"></div>
+</section>
+</main>
+<footer>© Nikolai Ivanov <a href="#home">Home ↑</a></footer>
+<dialog id="bio">
+  <button class="close" aria-label="Close">×</button>
+  <div class="label">Behind the camera</div>
+  <h2>Nikolai Ivanov</h2>
+  <p>I photograph the coastlines of Greece and the mountains and cities of Bulgaria from above. I look for the small details that give a landscape scale — a boat in clear water, a turn in a mountain road, a line of lights at dusk.</p>
+</dialog>
+<dialog id="viewer" aria-label="Photo viewer">
+  <button class="close" aria-label="Close">×</button>
+  <img alt="">
+  <button class="prev" aria-label="Previous photograph"><svg><use href="#arrow"/></svg></button>
+  <button class="next" aria-label="Next photograph"><svg><use href="#arrow"/></svg></button>
+  <span aria-live="polite"></span>
+</dialog>
+</body></html>
